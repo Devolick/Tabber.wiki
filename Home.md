@@ -25,4 +25,7 @@ _Events_
 
 **ShadowTabberItem** - Class to display the shadow when dragging Tab to TabPanel. 
 
+## License
+[Mit](https://raw.githubusercontent.com/Devolick/Tabber/master/LICENSE)
+
 I thank you for your attention.
